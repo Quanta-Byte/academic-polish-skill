@@ -1,0 +1,4 @@
+concept,canonical_zh,canonical_en,variants_zh,variants_en,abbr,long_en,note
+lidar,激光雷达,LiDAR,,LIDAR|lidar|Lidar,,light detection and ranging,英文首现写 light detection and ranging (LiDAR)；中文统一“激光雷达”
+pseudo point cloud,伪点云,pseudo point cloud,虚拟点云|伪激光点云,pseudo-point cloud|virtual point cloud,,,中英双语条目示例
+Metric3D,Metric3D 模型,Metric3D,,metric3d|Metric3d,,,模型名大小写固定

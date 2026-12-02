@@ -1,0 +1,22 @@
+[
+  {"sid": "S0002",
+   "original": "实验结果证明，该方法在自建数据集上将 mAP 从 76.5% 提升到 82.1%，推理速度达到 31.2 FPS。",
+   "revised": "实验结果表明，该方法在自建数据集上将 mAP 从 76.5% 提升到 82.1%，推理速度达到 31.2 FPS。",
+   "edit_types": ["hedge_guard"],
+   "reason": "“证明”对应单数据集实验的证据强度偏高，改为“表明”；76.5%、82.1%、31.2 FPS 均未改动。",
+   "risk": "high", "human_confirm": true,
+   "override": "有意的断言强度校正：该结论来自单一自建数据集，未做跨数据集验证。"},
+  {"sid": "S0003",
+   "original": "此外，该方法完全不受光照影响，可以显著降低漏检率。",
+   "revised": "此外，该方法受光照影响较小，可降低漏检率。",
+   "edit_types": ["hedge_guard", "register_tone"],
+   "reason": "“完全不受……影响”为绝对化表述，按摘要常见审稿意见改为限定表述；示例中故意改变否定范围（不受→受……较小）以演示守恒校验拦截，需作者确认。",
+   "risk": "high", "human_confirm": true,
+   "override": "作者在讨论部分承认夜间性能下降，摘要的“完全不受”与正文冲突，改为限定表述并请作者确认措辞。"},
+  {"sid": "S0005",
+   "original": "我们使用 Metric3D 模型生成深度图，然后把深度图转为点云。",
+   "revised": "本文使用 Metric3D 模型生成深度图，然后将深度图转换为点云。",
+   "edit_types": ["register_tone", "word_choice"],
+   "reason": "“然后……转为”口语化，改为“随后/将……转换为”；“我们”在期刊正文中统一为“本文”。",
+   "risk": "low", "human_confirm": false}
+]
